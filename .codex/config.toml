@@ -1,0 +1,3 @@
+# OpenAI Codex discovery config for Solo Business OS
+[skills]
+paths = [".agents/skills", "skills"]

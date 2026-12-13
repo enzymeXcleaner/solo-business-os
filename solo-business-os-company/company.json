@@ -1,0 +1,40 @@
+{
+  "schema": "solo-business-os/company-template/v1",
+  "name": "solo-business-os",
+  "displayName": "Solo Business OS",
+  "tier": "FREE",
+  "description": "20/80 1-person business template (2 starter roles, zero VAT/tax bloat, fail-closed stock & cash tie-out).",
+  "governance": {
+    "human_board_role": "Solo Founder (100% Approval Authority)",
+    "tax_vat_policy": "OUTSOURCED_FILING_WITH_INTERNAL_SELF_AUDIT",
+    "require_board_approval_for": [
+      "send_external_outreach",
+      "place_purchase_order",
+      "change_ads_budget",
+      "adjust_stock_variance",
+      "approve_tax_filing"
+    ]
+  },
+  "org_chart": [
+    {
+      "id": "solo-ceo-orchestrator",
+      "title": "Solo CEO Control Plane",
+      "reports_to": "human-founder",
+      "monthly_budget_cap_usd": 25,
+      "heartbeat": "weekly-monday-08:00",
+      "skills": [
+        "solo-business-os-control-plane"
+      ]
+    },
+    {
+      "id": "stock-cash-starter",
+      "title": "Stock & Cash Tie-Out Guardian (Starter)",
+      "reports_to": "solo-ceo-orchestrator",
+      "monthly_budget_cap_usd": 15,
+      "heartbeat": "monthly-day-28-09:00",
+      "skills": [
+        "solo-business-os-stock-cash-starter"
+      ]
+    }
+  ]
+}

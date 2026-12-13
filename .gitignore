@@ -1,0 +1,9 @@
+node_modules/
+outputs/
+*.local.md
+*.local.json
+config/private-*.md
+config/private-*.json
+.DS_Store
+Thumbs.db
+*.log

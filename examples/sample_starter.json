@@ -1,0 +1,81 @@
+{
+  "company_name": "Demo Solo Brand (Free Starter)",
+  "period": "2026-12",
+  "currency": "USD",
+  "inventory": [
+    {
+      "sku": "SOLO-KIT-01",
+      "name": "Flagship Home Kit (Starter)",
+      "unit_cost": 12,
+      "opening_qty": 100,
+      "inbound_qty": 150,
+      "sold_qty": 180,
+      "promo_damaged_qty": 5,
+      "return_inbound_qty": 2,
+      "actual_count_qty": 67
+    },
+    {
+      "sku": "SOLO-REFILL-02",
+      "name": "Refill Pack 500ml (Intentional -2 Variance Demo)",
+      "unit_cost": 8,
+      "opening_qty": 90,
+      "inbound_qty": 60,
+      "sold_qty": 70,
+      "promo_damaged_qty": 2,
+      "return_inbound_qty": 0,
+      "actual_count_qty": 76
+    }
+  ],
+  "cash_summary": {
+    "opening_cash": 12000,
+    "actual_bank_plus_cash": 17500
+  },
+  "cash_transactions": [
+    {
+      "tx_id": "TX-01",
+      "date": "2026-12-05",
+      "direction": "IN",
+      "category": "WHOLESALE_DEALER",
+      "counterparty": "Partner Shop A",
+      "amount": 8500
+    },
+    {
+      "tx_id": "TX-02",
+      "date": "2026-12-14",
+      "direction": "IN",
+      "category": "DIRECT_STORE",
+      "counterparty": "Marketplace COD Payout",
+      "amount": 4200
+    },
+    {
+      "tx_id": "TX-03",
+      "date": "2026-12-09",
+      "direction": "OUT",
+      "category": "INVENTORY_PO",
+      "counterparty": "Factory Batch #12",
+      "amount": 4600
+    },
+    {
+      "tx_id": "TX-04",
+      "date": "2026-12-18",
+      "direction": "OUT",
+      "category": "ADS_MARKETING",
+      "counterparty": "Paid Social Ads",
+      "amount": 1800
+    },
+    {
+      "tx_id": "TX-05",
+      "date": "2026-12-26",
+      "direction": "OUT",
+      "category": "OUTSOURCED_TAX_OPS",
+      "counterparty": "External Tax Accountant Fee",
+      "amount": 800
+    }
+  ],
+  "external_tax_report": {
+    "expected_revenue_basis": 12700,
+    "reported_revenue": 12700,
+    "expected_expense_basis": 7200,
+    "reported_input_expenses": 7200
+  }
+}

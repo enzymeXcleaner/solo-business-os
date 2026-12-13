@@ -1,0 +1,49 @@
+{
+  "name": "solo-business-os",
+  "version": "3.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Solo Business OS for 1-person companies (20/80 edition): importable Solo Business OS/Clipmart company template & zero-server agent skills for R&D, sales, stock & cash.",
+  "license": "MIT",
+  "keywords": [
+    "solo-business-os",
+    "solo-business-os-company",
+    "solo-business-os",
+    "clipmart",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-governance",
+    "autonomous-agents",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "hermes",
+    "mcp",
+    "multi-agent",
+    "openclaw",
+    "workflow-automation"
+  ],
+  "bin": {
+    "solo-business-os": "./scripts/calc_solo_starter.mjs",
+    "solo-business-os-install": "./scripts/install_skills.mjs"
+  },
+  "files": [
+    "README.md",
+    "README.vi.md",
+    "AGENTS.md",
+    "LICENSE",
+    "plugin.json",
+    "skills/",
+    ".agents/",
+    ".claude-plugin/",
+    ".codex/",
+    "solo-business-os-company/",
+    "scripts/",
+    "examples/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
