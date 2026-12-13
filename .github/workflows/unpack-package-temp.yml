@@ -1,0 +1,43 @@
+name: unpack-package-temp
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack package
+        run: |
+          set -euo pipefail
+          zip=$(ls pkg-*.zip)
+          echo "ZIP=$zip"
+          unzip -l "$zip"
+          rm -rf /tmp/pkg
+          mkdir -p /tmp/pkg
+          unzip -o "$zip" -d /tmp/pkg
+          rm -rf /tmp/pkg/__MACOSX /tmp/pkg/.git
+          find /tmp/pkg -name .DS_Store -delete
+          src=/tmp/pkg
+          repo="${GITHUB_REPOSITORY##*/}"
+          mapfile -t entries < <(ls -A /tmp/pkg)
+          if [ "${#entries[@]}" -eq 1 ] && [ -d "/tmp/pkg/${entries[0]}" ]; then
+            case "${entries[0]}" in
+              pkg-*|"$repo"|"$repo"-*|"$repo"_*)
+                src="/tmp/pkg/${entries[0]}"
+                ;;
+            esac
+          fi
+          echo "SRC=$src"
+          rm -rf "$src/.git"
+          cp -a "$src"/. .
+          rm -f "$zip"
+          rm -f .github/workflows/unpack-package-temp.yml
+          git config user.name "enzymeXcleaner"
+          git config user.email "enzymeXcleaner@users.noreply.github.com"
+          git add -A -f
+          git status --short
+          echo "FILE_COUNT=$(git ls-files | wc -l)"
+          git ls-files
+          git commit -m "Add v3.0.0 skill package"
+          git push
