@@ -27,7 +27,7 @@
 
 ### Option 1 — Run the Deterministic Stock & Cash Tie-Out Engine Locally (3 seconds)
 ```bash
-git clone https://github.com/enzymeXcleaner/solo-business-os.git
+git clone https://github.com/startoheroproducts/solo-business-os.git
 cd solo-business-os
 node scripts/calc_solo_starter.mjs --input examples/sample_starter.json --out-dir outputs/starter_demo
 ```
@@ -38,12 +38,12 @@ node scripts/calc_solo_starter.mjs --input examples/sample_starter.json --out-di
 node scripts/install_skills.mjs --target all
 
 # Or via Agent Skills CLI (skills.sh)
-npx skills add enzymeXcleaner/solo-business-os -g
+npx skills add startoheroproducts/solo-business-os -g
 ```
 
 ### Option 3 — Import Into Solo Business OS / Clipmart
 ```bash
-npx solo-business-osai company import --from https://github.com/enzymeXcleaner/solo-business-os/tree/main/solo-business-os-company
+npx solo-business-osai company import --from https://github.com/startoheroproducts/solo-business-os/tree/main/solo-business-os-company
 ```
 
 ---
