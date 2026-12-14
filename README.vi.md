@@ -18,7 +18,7 @@ node scripts/install_skills.mjs --target all
 
 ### Import thẳng vào Solo Business OS / Clipmart
 ```bash
-npx solo-business-osai company import --from https://github.com/enzymeXcleaner/solo-business-os/tree/main/solo-business-os-company
+npx solo-business-osai company import --from https://github.com/startoheroproducts/solo-business-os/tree/main/solo-business-os-company
 ```
 
 ---
